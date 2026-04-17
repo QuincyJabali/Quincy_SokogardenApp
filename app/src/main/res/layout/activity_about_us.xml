@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="#A9DAE0"
+    android:layout_height="match_parent"
+    tools:context=".AboutUsActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Us "
+            android:textSize="24sp"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textStyle="bold|italic"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/shape1"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/aboutTxt"
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:padding="10dp"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:text="Welcome to our eCommerce app, a simple and user-friendly platform designed to make online shopping easy and accessible to anyone. Users can quickly signup to create an account, securely sign in , and browse a wide view of products with detailed descriptions and images. Our seemless check-out proccess allows customers to pay conviniently using M-pesa."
+            android:layout_margin="10dp"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/listenBtn"
+            android:backgroundTint="#9C27B0"
+            android:text="Listen"
+            android:textColor="@color/white"
+            android:padding="15dp"
+            android:textSize="22sp"
+            android:layout_margin="20dp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/speechTxt"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:text="text will appear here..."/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#9C27B0"
+            android:textColor="@color/white"
+            android:text="Tap to speak"
+            android:textSize="22sp"
+            android:padding="15dp"
+            android:layout_margin="20dp"
+            android:id="@+id/speakBtn"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</ScrollView>
